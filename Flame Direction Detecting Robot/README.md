@@ -74,7 +74,7 @@ Test only with a small, controlled flame such as a candle, away from anything fl
 
 ## Files
 
-- [flame_tracking_robot.ino](flame_tracking_robot.ino): Arduino sketch
+- [Flame_Direction_Detecting_Robot.ino](flame_tracking_robot.ino): Arduino sketch
 - [README.md](README.md): this file
 
 ## Author
