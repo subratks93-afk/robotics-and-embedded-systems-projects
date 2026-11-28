@@ -48,7 +48,7 @@ Connect the flame sensors' VCC and GND to the Arduino 5V and GND. Power the L293
 
 1. Mount the two flame sensors at the front of the robot, angled slightly left and right, so each one faces a different side.
 2. Wire the components as in the table above.
-3. Open [flame_tracking_robot.ino](flame_tracking_robot.ino) in the Arduino IDE.
+3. Open [Flame_Direction_Detecting_Robot.ino](Flame_Direction_Detecting_Robot.ino) in the Arduino IDE.
 4. Select your board and port, then upload.
 5. Open the Serial Monitor at 9600 baud to see the sensor percentages and the chosen direction.
 
@@ -74,7 +74,7 @@ Test only with a small, controlled flame such as a candle, away from anything fl
 
 ## Files
 
-- [Flame_Direction_Detecting_Robot.ino](flame_tracking_robot.ino): Arduino sketch
+- [Flame_Direction_Detecting_Robot.ino](Flame_Direction_Detecting_Robot.ino): Arduino sketch
 - [README.md](README.md): this file
 
 ## Author
