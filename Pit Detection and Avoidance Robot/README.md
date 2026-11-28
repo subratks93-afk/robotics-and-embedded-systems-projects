@@ -43,7 +43,7 @@ Connect the IR sensors' VCC and GND to the Arduino 5V and GND. Power the L293D m
 
 1. Mount the three IR sensors at the front of the robot, facing down toward the floor.
 2. Wire the components as in the table above.
-3. Open `pit_detector_ir3.ino` in the Arduino IDE.
+3. Open [pit_detector_ir3.ino](pit_detector_ir3.ino) in the Arduino IDE.
 4. Select your board and port, then upload.
 5. Place the robot on a table and switch it on.
 
@@ -79,8 +79,8 @@ To test the sensors, upload a short sketch that prints `digitalRead(2)`, `digita
 
 ## Files
 
-- `pit_detector_ir3.ino`: Arduino sketch
-- `README.md`: this file
+- [pit_detector_ir3.ino](pit_detector_ir3.ino): Arduino sketch
+- [README.md](README.md): this file
 
 ## Author
 
