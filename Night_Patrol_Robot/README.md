@@ -2,7 +2,7 @@
 
 A small security robot built with an Arduino Nano. It patrols only in the dark with its LED headlight on. If the PIR sensor detects a person, the robot stops and the buzzer beeps until the movement is gone. In the light, the robot stays stopped.
 
-Sketch: `Night_Patrol_Robot.ino`
+Sketch: [Night_Patrol_Robot.ino](Night_Patrol_Robot.ino)
 
 ## Components
 
