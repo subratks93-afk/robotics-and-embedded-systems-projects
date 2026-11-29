@@ -29,7 +29,6 @@ The robot has three states:
 - 16x2 LCD (parallel, 4-bit mode, no I2C)
 - Battery pack
 - Jumper wires
-- Resistors for a voltage divider on the ultrasonic ECHO pin (for example 1 kΩ and 2 kΩ)
 
 ## Pin connections
 
@@ -38,7 +37,9 @@ The robot has three states:
 | IR sensor 1 (OUT) | GPIO 34 |
 | IR sensor 2 (OUT) | GPIO 35 |
 | Ultrasonic TRIG | GPIO 18 |
-| Ultrasonic ECHO | GPIO 19 (through a voltage divider) |
+| Ultrasonic ECHO | GPIO 19 |
+| Ultrasonic VCC | 3.3 V |
+| Ultrasonic GND | GND |
 | Motor driver IN1 | GPIO 25 |
 | Motor driver IN2 | GPIO 26 |
 | Motor driver IN3 | GPIO 27 |
@@ -52,7 +53,7 @@ The robot has three states:
 
 Notes on the wiring:
 
-- The HC-SR04 ECHO pin outputs 5 V, but ESP32 pins accept only 3.3 V. Use a voltage divider (for example 1 kΩ and 2 kΩ) between ECHO and GPIO 19.
+- The HC-SR04 is powered from the ESP32 3.3 V pin, so its ECHO pin outputs 3.3 V and can be connected directly to GPIO 19. No voltage divider is needed. If you power the HC-SR04 from 5 V instead, ECHO outputs 5 V, which is too high for the ESP32, so add a voltage divider (for example 1 kΩ and 2 kΩ) between ECHO and GPIO 19.
 - GPIO 34 and 35 are input-only pins, which is fine for the IR sensors.
 - GPIO 2 is a boot pin on the ESP32. If upload or boot fails, disconnect the LCD D5 wire while uploading, or move D5 to another free pin and change the `LiquidCrystal` line in the code.
 - Power the motor driver from the battery pack, and connect the battery GND, motor driver GND and ESP32 GND together (common ground).
